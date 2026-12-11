@@ -1,7 +1,7 @@
 {
-  "snapshot": "9bbf8fc2b9bf542196ae65cd1bdbe39c34cc165c5cd7af1407f24284844ce5ed",
+  "snapshot": "ab18d37133c86bc4cde7696f84fbd3d75a77c7ea30fa996a0a3872629bb908db",
   "version": "3.3.0",
-  "release_tag": "apx-3.3.0-3",
-  "updated_at": "2026-12-09T21:19:24+00:00",
+  "release_tag": "apx-3.3.0-4",
+  "updated_at": "2026-12-11T23:43:04+00:00",
   "upstream_base": "https://cnb.cool/erinilis/apx-plugin-releases/-/git/raw/main"
 }
